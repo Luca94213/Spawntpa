@@ -1,0 +1,11 @@
+# Seconds after being hit by another PLAYER during which /spawn is blocked
+combat-seconds: 30
+
+# World whose spawn point /spawn uses. Leave empty for the main world.
+world: ""
+
+messages:
+  combat: "&cYou are in combat!"
+  success: "&aTeleported to spawn!"
+  failed: "&cCouldn't teleport you to spawn."
+  no-world: "&cSpawn world not found."

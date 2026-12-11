@@ -1,0 +1,13 @@
+name: SpawnTP
+version: '${project.version}'
+main: dev.spawntp.SpawnTP
+api-version: '26.3'
+description: /spawn with a combat check
+commands:
+  spawn:
+    description: Teleport to the world spawn
+    usage: /spawn
+permissions:
+  spawntp.use:
+    description: Allows /spawn
+    default: true
